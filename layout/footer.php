@@ -1,0 +1,7 @@
+</div>
+<footer class="text-center py-5 mt-5 border-top bg-white">
+    <p class="text-muted small">&copy; 2026 Minimalist Blog Project. Built for Excellence.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
